@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+
+}
+
+
+button{
+  
+    /* margin-top: 20%;
+    margin-left: 49%; */
+    padding: 1rem;
+    background-color: rgb(138, 213, 64);
+    font-size: larger;
+    font-family: Arial, Helvetica, sans-serif;
+     cursor: pointer;
+    
+    position: fixed;
+    top: 23%;
+    left: 40%;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+    background-image: url(https://thumbs.dreamstime.com/b/top-wood-table-pink-cherry-blossom-flower-sky-background-empty-ready-your-product-display-montage-85881208.jpg);
+}
+
+span{
+  padding: 5rem;
+  border-radius: 0.5rem;
+    width: 50%;
+    height: auto;
+    background-color: rgb(232, 228, 228);
+    position: fixed;
+    top: 33%;
+    right: 25%;
+    display: inline-block;
+    border: 2px solid black;
+    font-size: xx-large;
+}
+
+
